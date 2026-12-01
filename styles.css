@@ -1045,10 +1045,19 @@ button:focus:not(:focus-visible) {
   display:inline-flex;
   gap:20px;
   align-items:center;
-  font-size:12px;
+  font-size:1rem;
   border-bottom:1px solid #839e7d;
   padding:10px 0;
   margin-top:18px;
+}
+.contact-copy .contact-support {
+  margin-top:24px;
+}
+.contact-support a {
+  font-size:1rem;
+  text-decoration:underline;
+  text-underline-offset:4px;
+  overflow-wrap:anywhere;
 }
 .contact-phone {
   display:block;

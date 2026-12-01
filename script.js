@@ -175,7 +175,7 @@ contactForm.addEventListener('submit',async event=>{
     if(!response.ok)throw new Error('Request failed');
     contactForm.reset();formStatus.textContent='Thank you. Your request has been sent. We’ll be in touch to arrange your walkthrough.';
   }catch{
-    formStatus.textContent='We couldn’t confirm delivery. Your details are still here. Please try again or email isaacdavidnino@gmail.com.';
+    formStatus.textContent='We couldn’t confirm delivery. Your details are still here. Please try again or email hello@getintrust.com.';
   }finally{
     clearTimeout(timeout);sending=false;button.disabled=false;button.removeAttribute('aria-busy');
   }
